@@ -5,11 +5,11 @@ const categories = [
   },
   {
     "name": "power bank",
-    "image": "https://cdn.phototourl.com/free/2026-08-28-f0c9cc4c-2909-484a-9fbf-cbf590a01dbc.jpg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796026460/caos2mypxlvvovumhknk.jpg"
   },
   {
     "name": "Airpods",
-    "image": "https://i.postimg.cc/RFxhsrCK/IMG-2012.webp"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796026481/k2type3sf2ufogp3uhqs.jpg"
   },
   {
     "name": "Cable",
@@ -21,7 +21,7 @@ const categories = [
   },
   {
     "name": "abc",
-    "image": "gggggg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796026469/zpzbasjfbqycslmmbigf.jpg"
   }
 ];
 
