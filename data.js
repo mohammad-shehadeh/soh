@@ -35,46 +35,116 @@ const categories = [
 
 const products = [
   {
-    "category": "Storage",
+    "category": "Earphone",
     "name": "USB 3.2 (A) 8GB",
     "price": 0,
     "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069242/m05ie0smprsbhrromwv0.jpg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069916/oopta0u3iteoely6wyzo.jpg"
   },
   {
-    "category": "Storage",
+    "category": "Earphone",
     "name": "USB 3.2 (A) 16GB",
     "price": 0,
     "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069236/natot7d29e0jjjj7z9nu.jpg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069910/p6xthma5jtllxtqpmtq5.jpg"
   },
   {
-    "category": "Storage",
+    "category": "Earphone",
     "name": "USB 3.2 (A) 32GB",
     "price": 0,
     "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069229/gkuhdecbrfqbj8thawua.jpg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069904/r6bc5hdfmaifs4e44bup.jpg"
   },
   {
-    "category": "Storage",
+    "category": "Earphone",
     "name": "USB 3.2 (A) 64GB",
     "price": 0,
     "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069222/aq8vbjucuzkwokluozeg.jpg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069898/tn4dplhlnm9fmb7dfxzv.jpg"
   },
   {
-    "category": "Storage",
+    "category": "Earphone",
     "name": "USB 3.2 (A) 128GB",
     "price": 0,
     "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069216/ezgnfevruy9hptrmelpb.jpg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069892/qjvztzgyc1lmxcmxi3p1.jpg"
   },
   {
-    "category": "Storage",
+    "category": "Earphone",
     "name": "USB 3.2 (A) 256GB",
     "price": 0,
     "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069206/avuingenmpzjjpo1g72t.jpg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069887/xtl4j2pwxsjufkfbsotv.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "USB 3.2 (A+C) 16GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069833/omffwyyis9wt7uupp1z1.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "USB 3.2 (A+C) 32GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069804/fokom1algujhwfsbwlka.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "USB 3.2 (A+C) 64GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069799/tvdv6avfgeot4jhpaolw.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "USB 3.2 (A+C) 128GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069794/dvzorkg1ms8gfv6cuk3l.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "USB 3.2 (A+C) 256GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069788/rxtkz2jjvz6zdcmafgkk.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "USB 3.2 (C) 16GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069782/ws0twpu9oqifqsukjkql.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "USB 3.2 (C) 32GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069778/lqzwz4mq1fsudkdlp2hv.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "USB 3.2 (C) 64GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069774/tkyheeciejeauohnkeav.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "USB 3.2 (C) 128GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069770/wibdk08rtknokyotdi2j.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "USB 3.2 (C) 256GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069767/kmshf28xh5ohk0za7cdr.jpg"
   },
   {
     "category": "Storage",
