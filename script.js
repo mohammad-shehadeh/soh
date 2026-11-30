@@ -514,7 +514,7 @@ document.addEventListener('DOMContentLoaded', () => {
             `*ملاحظات:* _________________`
         );
 
-        window.open(`https://wa.me/972597258885?text=${message}`, '_blank');
+        window.open(`https://wa.me/972566888825?text=${message}`, '_blank');
     });  
 
     // أحداث اللمس للسلايدر
