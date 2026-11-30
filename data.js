@@ -31,6 +31,41 @@ const categories = [
 
 const products = [
   {
+    "category": "Storage",
+    "name": "BT043",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062833/lpj0pbl6qw42kwytrabj.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "BT056",
+    "price": 0,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062816/acbagvcqzljhewpw3ioi.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "BT016",
+    "price": 0,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062810/h53pmdkqpfkzzstmrw97.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "BT030",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062804/nyieltaojpbxg2gfi1zw.png"
+  },
+  {
+    "category": "Storage",
+    "name": "BT011",
+    "price": 20,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062797/ic2cd4utwawgpilw70yx.jpg"
+  },
+  {
     "category": "Air pods",
     "name": "BT021",
     "price": 15,
