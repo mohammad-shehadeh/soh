@@ -36,6 +36,48 @@ const categories = [
 const products = [
   {
     "category": "Storage",
+    "name": "USB 3.2 (A) 8GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069242/m05ie0smprsbhrromwv0.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A) 16GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069236/natot7d29e0jjjj7z9nu.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A) 32GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069229/gkuhdecbrfqbj8thawua.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A) 64GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069222/aq8vbjucuzkwokluozeg.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A) 128GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069216/ezgnfevruy9hptrmelpb.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A) 256GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069206/avuingenmpzjjpo1g72t.jpg"
+  },
+  {
+    "category": "Storage",
     "name": "Memory 256GB",
     "price": 0,
     "discountedPrice": null,
