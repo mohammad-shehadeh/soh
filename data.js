@@ -32,6 +32,13 @@ const categories = [
 const products = [
   {
     "category": "Air pods",
+    "name": "BT021",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062690/iacnlinfvlpvw1rreoou.jpg"
+  },
+  {
+    "category": "Air pods",
     "name": "BT020",
     "price": 15,
     "discountedPrice": 20,
