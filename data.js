@@ -35,6 +35,118 @@ const categories = [
 
 const products = [
   {
+    "category": "Storage",
+    "name": "Memory 256GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068488/qcahf6iznalefkvmmfcw.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "Memory 128GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068481/ql1sqalxygiqro1aiu7d.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "Memory 64GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068476/f2ejweygyoyzrnuuascq.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "Memory 32GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068471/dleofzfqbfrthqwpefry.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "Memory 16GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068465/fmzva3yjja2mhtzridxx.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK027L",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068006/pz2suswvnqfdssjg981i.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK027S",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068000/br7ac7cpecx1nwlhoqz3.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK027M",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067979/km89yq9aoqgfiqyamijn.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK026L",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067969/n3rawh7fji40vm9zkezu.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK026S",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067959/vkdeftggtxligdhtegsh.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK026M",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067951/megdljgysygyixvusm8h.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK025",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067938/vcnokh7lhxekxh72k0wm.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK023",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067931/hvde3vxvrwir7ewpx6w0.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK022",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067900/csbv4h85ftumk8thopkw.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK021",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067845/svi3x9hqnybj15nnk8xd.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK020",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067840/ukun9ppkxj9mjgwkpczh.jpg"
+  },
+  {
     "category": "Air pods",
     "name": "BT057",
     "price": 15,
