@@ -31,35 +31,35 @@ const categories = [
 
 const products = [
   {
-    "category": "Storage",
+    "category": "Air pods",
     "name": "BT043",
     "price": 15,
     "discountedPrice": 20,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062833/lpj0pbl6qw42kwytrabj.jpg"
   },
   {
-    "category": "Storage",
+    "category": "Air pods",
     "name": "BT056",
     "price": 0,
     "discountedPrice": 20,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062816/acbagvcqzljhewpw3ioi.jpg"
   },
   {
-    "category": "Storage",
+    "category": "Air pods",
     "name": "BT016",
     "price": 0,
     "discountedPrice": 20,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062810/h53pmdkqpfkzzstmrw97.jpg"
   },
   {
-    "category": "Storage",
+    "category": "Air pods",
     "name": "BT030",
     "price": 15,
     "discountedPrice": 20,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062804/nyieltaojpbxg2gfi1zw.png"
   },
   {
-    "category": "Storage",
+    "category": "Air pods",
     "name": "BT011",
     "price": 20,
     "discountedPrice": null,
@@ -78,46 +78,6 @@ const products = [
     "price": 15,
     "discountedPrice": 20,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062609/ykynqud5fh6nscidl6vn.jpg"
-  },
-  {
-    "category": "كرستال",
-    "name": "سايد لامب كريستال P6022-6",
-    "price": 1300,
-    "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dygc5b8cn/image/upload/v1745651866/sb6iipofsj3tqrv661vh.jpg"
-  },
-  {
-    "category": "power bank",
-    "name": "ثريا كرستال",
-    "price": null,
-    "discountedPrice": 2200,
-    "image": "https://wuilt-assets-v2-dev.s3.amazonaws.com/cl2777uly0044396zj2enh2r6_4fcbd7b6-cc4d-4b5c-b255-193930e460b0.jpg"
-  },
-  {
-    "category": "power bank",
-    "name": "ثريا كرستال طويل",
-    "price": 2800,
-    "image": "https://m.media-amazon.com/images/I/71nrcOr+VpL._AC_SL1500_.jpg"
-  },
-  {
-    "category": "power bank",
-    "name": "مصباح ليد 10 واط",
-    "price": 70,
-    "discountedPrice": 140,
-    "image": "https://i.postimg.cc/MTwBn7xK/IMG-7208.jpg"
-  },
-  {
-    "category": "power bank",
-    "name": "مصباح حديقة مقاوم للماء",
-    "price": 44.5,
-    "image": "https://res.cloudinary.com/dygc5b8cn/image/upload/v1745307709/sif2kddhsab2goktrmdp.jpg",
-    "discountedPrice": 50
-  },
-  {
-    "category": "Car carger",
-    "name": "مصباح مكتب LED",
-    "price": 45.75,
-    "image": "https://res.cloudinary.com/dygc5b8cn/image/upload/v1745269296/mtszbxef5jbt9k7aq1av.jpg"
   }
 ];
 
