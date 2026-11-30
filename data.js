@@ -1,5 +1,9 @@
 const categories = [
   {
+    "name": "Earphone",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796066016/davmvahgyedtjlvgqhar.jpg"
+  },
+  {
     "name": "Storage",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060970/anesftkn6g1zyi1thogi.jpg"
   },
@@ -12,7 +16,7 @@ const categories = [
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796061245/ofjpfn4lljd86jljck9i.jpg"
   },
   {
-    "name": "Car carger",
+    "name": "Car charger",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060671/y0xhoi0to1hmjrh5rqow.jpg"
   },
   {
