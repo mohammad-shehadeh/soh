@@ -31,6 +31,13 @@ const categories = [
 
 const products = [
   {
+    "category": "Air pods",
+    "name": "BT020",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062609/ykynqud5fh6nscidl6vn.jpg"
+  },
+  {
     "category": "كرستال",
     "name": "سايد لامب كريستال P6022-6",
     "price": 1300,
