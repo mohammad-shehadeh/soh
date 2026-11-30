@@ -32,6 +32,48 @@ const categories = [
 const products = [
   {
     "category": "Air pods",
+    "name": "BT057",
+    "price": 15,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063800/uux0lkbwl4tau3rd1yjd.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT058",
+    "price": 15,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063795/jsvbnldyyhetdwenana3.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT059",
+    "price": 10,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063791/yv2fdcvw64t33kqwjgka.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT060",
+    "price": 10,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063786/tcodsqhllr4ezuubmfnl.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT061",
+    "price": 15,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063782/xrdyiur651mrcpipjptr.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT062",
+    "price": 15,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063779/b9nduwhq9tahcoiom4pg.jpg"
+  },
+  {
+    "category": "Air pods",
     "name": "BT022 pro",
     "price": 0,
     "discountedPrice": 15,
