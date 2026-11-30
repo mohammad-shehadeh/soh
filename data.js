@@ -1,7 +1,7 @@
 const categories = [
   {
     "name": "USB drive",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796023840/wldodfc7x5ziiylihzcp.png"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796024064/yahpxmv8ivrhtmpd9ded.webp"
   },
   {
     "name": "power bank",
