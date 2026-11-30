@@ -32,6 +32,27 @@ const categories = [
 const products = [
   {
     "category": "Air pods",
+    "name": "BT022 pro",
+    "price": 0,
+    "discountedPrice": 15,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063405/jmntyiayuuygz5zfw1ub.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT021 pro",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063398/kn3wicylpityyhgxxsg3.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT020 pro",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063391/ocoibg64omkxybracuiu.jpg"
+  },
+  {
+    "category": "Air pods",
     "name": "BT043",
     "price": 15,
     "discountedPrice": 20,
