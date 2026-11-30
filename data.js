@@ -1,27 +1,31 @@
 const categories = [
   {
-    "name": "USB drive",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796024064/yahpxmv8ivrhtmpd9ded.webp"
+    "name": "Storage",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060970/anesftkn6g1zyi1thogi.jpg"
+  },
+  {
+    "name": "Air pods",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060642/kkutlfrzocdjra7idddt.jpg"
   },
   {
     "name": "power bank",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796026460/caos2mypxlvvovumhknk.jpg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796061245/ofjpfn4lljd86jljck9i.jpg"
   },
   {
-    "name": "Airpods",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796026481/k2type3sf2ufogp3uhqs.jpg"
-  },
-  {
-    "name": "Cable",
-    "image": "https://i.postimg.cc/fTRLgfsB/IMG-2013.webp"
+    "name": "Car carger",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060671/y0xhoi0to1hmjrh5rqow.jpg"
   },
   {
     "name": "Holder",
-    "image": "https://i.postimg.cc/C5jXbxw7/IMG-2035.jpg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060693/kexr4jpkdyhitx7wtw79.jpg"
   },
   {
-    "name": "abc",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796026469/zpzbasjfbqycslmmbigf.jpg"
+    "name": "Adapter",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796061518/dn3weycpb3ug6hi3igtx.jpg"
+  },
+  {
+    "name": "speaker",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060737/wfe5e74pgemdxtl90b28.jpg"
   }
 ];
 
@@ -61,7 +65,7 @@ const products = [
     "discountedPrice": 50
   },
   {
-    "category": "Airpods",
+    "category": "Car carger",
     "name": "مصباح مكتب LED",
     "price": 45.75,
     "image": "https://res.cloudinary.com/dygc5b8cn/image/upload/v1745269296/mtszbxef5jbt9k7aq1av.jpg"
