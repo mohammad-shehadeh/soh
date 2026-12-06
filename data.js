@@ -17,7 +17,15 @@ const categories = [
   }
 ];
 
-const products = [];
+const products = [
+  {
+    "category": "Hard tools",
+    "name": "Rl-601S",
+    "price": 70,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796582428/qddmfdewihthmawj9dm3.jpg"
+  }
+];
 
 window.categories = categories;
 window.products = products;
