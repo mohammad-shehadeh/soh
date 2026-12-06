@@ -1,29 +1,374 @@
 const categories = [
   {
-    "name": "Hard tools",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796582224/qrgcqhnpfclr8e74ue8g.jpg"
+    "name": "Earphone",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796066016/davmvahgyedtjlvgqhar.jpg"
   },
   {
-    "name": "Liquid tools",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796582050/vvanfthfmcx7ox427wbp.jpg"
+    "name": "Storage",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060970/anesftkn6g1zyi1thogi.jpg"
   },
   {
-    "name": "Microscope",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796581346/xnbmyg9t5o7szfzb1ksa.jpg"
+    "name": "Air pods",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060642/kkutlfrzocdjra7idddt.jpg"
   },
   {
-    "name": "machine",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796582365/fi9hzcgdc7fayh47wmth.jpg"
+    "name": "power bank",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796061245/ofjpfn4lljd86jljck9i.jpg"
+  },
+  {
+    "name": "Car charger",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060671/y0xhoi0to1hmjrh5rqow.jpg"
+  },
+  {
+    "name": "Holder",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060693/kexr4jpkdyhitx7wtw79.jpg"
+  },
+  {
+    "name": "Adapter",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796061518/dn3weycpb3ug6hi3igtx.jpg"
+  },
+  {
+    "name": "speaker",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060737/wfe5e74pgemdxtl90b28.jpg"
   }
 ];
 
 const products = [
   {
-    "category": "Hard tools",
-    "name": "Rl-601S",
-    "price": 70,
+    "category": "Storage",
+    "name": "USB 3.2 (A) 8GB",
+    "price": 0,
     "discountedPrice": null,
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796582428/qddmfdewihthmawj9dm3.jpg"
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069916/oopta0u3iteoely6wyzo.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A) 16GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069910/p6xthma5jtllxtqpmtq5.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A) 32GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069904/r6bc5hdfmaifs4e44bup.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A) 64GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069898/tn4dplhlnm9fmb7dfxzv.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A) 128GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069892/qjvztzgyc1lmxcmxi3p1.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A) 256GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069887/xtl4j2pwxsjufkfbsotv.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A+C) 16GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069833/omffwyyis9wt7uupp1z1.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A+C) 32GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069804/fokom1algujhwfsbwlka.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A+C) 64GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069799/tvdv6avfgeot4jhpaolw.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A+C) 128GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069794/dvzorkg1ms8gfv6cuk3l.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (A+C) 256GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069788/rxtkz2jjvz6zdcmafgkk.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (C) 16GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069782/ws0twpu9oqifqsukjkql.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (C) 32GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069778/lqzwz4mq1fsudkdlp2hv.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (C) 64GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069774/tkyheeciejeauohnkeav.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (C) 128GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069770/wibdk08rtknokyotdi2j.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "USB 3.2 (C) 256GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069767/kmshf28xh5ohk0za7cdr.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "Memory 256GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068488/qcahf6iznalefkvmmfcw.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "Memory 128GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068481/ql1sqalxygiqro1aiu7d.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "Memory 64GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068476/f2ejweygyoyzrnuuascq.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "Memory 32GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068471/dleofzfqbfrthqwpefry.jpg"
+  },
+  {
+    "category": "Storage",
+    "name": "Memory 16GB",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068465/fmzva3yjja2mhtzridxx.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK027L",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068006/pz2suswvnqfdssjg981i.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK027S",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068000/br7ac7cpecx1nwlhoqz3.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK027M",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067979/km89yq9aoqgfiqyamijn.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK026L",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067969/n3rawh7fji40vm9zkezu.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK026S",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067959/vkdeftggtxligdhtegsh.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK026M",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067951/megdljgysygyixvusm8h.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK025",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067938/vcnokh7lhxekxh72k0wm.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK023",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067931/hvde3vxvrwir7ewpx6w0.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK022",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067900/csbv4h85ftumk8thopkw.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK021",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067845/svi3x9hqnybj15nnk8xd.jpg"
+  },
+  {
+    "category": "speaker",
+    "name": "SPK020",
+    "price": 0,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067840/ukun9ppkxj9mjgwkpczh.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT057",
+    "price": 15,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063800/uux0lkbwl4tau3rd1yjd.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT058",
+    "price": 15,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063795/jsvbnldyyhetdwenana3.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT059",
+    "price": 10,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063791/yv2fdcvw64t33kqwjgka.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT060",
+    "price": 10,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063786/tcodsqhllr4ezuubmfnl.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT061",
+    "price": 15,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063782/xrdyiur651mrcpipjptr.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT062",
+    "price": 15,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063779/b9nduwhq9tahcoiom4pg.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT022 pro",
+    "price": 0,
+    "discountedPrice": 15,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063405/jmntyiayuuygz5zfw1ub.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT021 pro",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063398/kn3wicylpityyhgxxsg3.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT020 pro",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796063391/ocoibg64omkxybracuiu.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT043",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062833/lpj0pbl6qw42kwytrabj.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT056",
+    "price": 0,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062816/acbagvcqzljhewpw3ioi.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT016",
+    "price": 0,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062810/h53pmdkqpfkzzstmrw97.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT030",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062804/nyieltaojpbxg2gfi1zw.png"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT011",
+    "price": 20,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062797/ic2cd4utwawgpilw70yx.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT021",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062690/iacnlinfvlpvw1rreoou.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "BT020",
+    "price": 15,
+    "discountedPrice": 20,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796062609/ykynqud5fh6nscidl6vn.jpg"
   }
 ];
 
