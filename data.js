@@ -1,5 +1,13 @@
 const categories = [
   {
+    "name": "diverse",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668456/wwjpsfsuubjyfrpdbebo.jpg"
+  },
+  {
+    "name": "Wireless charger",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668450/i4yzgiyyn90m9lefe0au.jpg"
+  },
+  {
     "name": "Headphones",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668198/mnktiql1hchw2donla1z.jpg"
   },
@@ -54,6 +62,195 @@ const categories = [
 ];
 
 const products = [
+  {
+    "category": "Wireless charger",
+    "name": "VD WLC005",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668581/qf3n2tnhpajjfltkoh1s.jpg"
+  },
+  {
+    "category": "Wireless charger",
+    "name": "VD WLC008",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668580/kvv4xbsyscdadeltqw4r.jpg"
+  },
+  {
+    "category": "Wireless charger",
+    "name": "VD WLC015",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668580/hhgbwbr6ziez1avbpx8f.jpg"
+  },
+  {
+    "category": "diverse",
+    "name": "VD FAN007",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668551/g6ujdylmbqoemxiikbq2.jpg"
+  },
+  {
+    "category": "diverse",
+    "name": "VD TAG001有条码",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668550/zcctrl1cqddmvohvxzcz.jpg"
+  },
+  {
+    "category": "diverse",
+    "name": "VD FAN003",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668549/zfvyi5jwl2dv9iqmposv.jpg"
+  },
+  {
+    "category": "diverse",
+    "name": "VD TAG010",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668548/vhvszg5nvrgzemo5r77p.jpg"
+  },
+  {
+    "category": "diverse",
+    "name": "VD FAN002",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668547/l8gmhcra1ladwawugtid.jpg"
+  },
+  {
+    "category": "diverse",
+    "name": "VD TAG011",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668547/h2djdw7de7yknuq8ok5r.jpg"
+  },
+  {
+    "category": "Adapter",
+    "name": "VD ADP051 1.5M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668355/lltf3prn42uo3rndtci3.jpg"
+  },
+  {
+    "category": "Adapter",
+    "name": "VD OTG004",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668354/aeal1kfs5puxd4wdnqpg.jpg"
+  },
+  {
+    "category": "Adapter",
+    "name": "VD ADP054",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668353/lfwrxjubw7zzmg1mmio2.jpg"
+  },
+  {
+    "category": "Adapter",
+    "name": "VD ADP055",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668352/wdhqh4mukbqskc4vlffy.jpg"
+  },
+  {
+    "category": "Adapter",
+    "name": "VD ADP052",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668352/mdmoqc7tardqemcxisgo.jpg"
+  },
+  {
+    "category": "Adapter",
+    "name": "VD ADP051 5M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668351/ol6oz6shayqc1c2o4p4h.jpg"
+  },
+  {
+    "category": "Adapter",
+    "name": "VD ADP051 3M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668350/ah4k8fztidbtbiy0wmzk.jpg"
+  },
+  {
+    "category": "Adapter",
+    "name": "VD ADP050",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668349/l0ax23bpkziuxafjx5e3.jpg"
+  },
+  {
+    "category": "Adapter",
+    "name": "VD ADP053",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668349/cg1bu2ussdpvwjf1d7pk.jpg"
+  },
+  {
+    "category": "Headphones",
+    "name": "VD HP014",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668296/efuv1dn1ocau7zcmpvq5.jpg"
+  },
+  {
+    "category": "Headphones",
+    "name": "VD HP003",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668295/l7wgxdmi2iev59uw3sho.jpg"
+  },
+  {
+    "category": "Headphones",
+    "name": "VD HP010",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668294/g54htpe3gzlm78ldnsxf.jpg"
+  },
+  {
+    "category": "Headphones",
+    "name": "VD HP016",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668293/brm43zogikgfbdmuakl7.jpg"
+  },
+  {
+    "category": "Headphones",
+    "name": "VD HP017",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668292/axagtkpyn4yoncypxuf7.jpg"
+  },
+  {
+    "category": "Headphones",
+    "name": "VD HP005",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668291/nhbdaeu8htkwylm0veay.jpg"
+  },
+  {
+    "category": "Headphones",
+    "name": "VD HP001",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668291/lwy9ycoxqk30cxfhyrsw.jpg"
+  },
+  {
+    "category": "Headphones",
+    "name": "VD HP002",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668290/abtsyndfbucriez3dmrm.jpg"
+  },
+  {
+    "category": "Headphones",
+    "name": "VD HP018",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668289/tgntangopibd4bjajjdv.jpg"
+  },
   {
     "category": "STABILIZER",
     "name": "VD SS02",
