@@ -1,5 +1,13 @@
 const categories = [
   {
+    "name": "Headphones",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668198/mnktiql1hchw2donla1z.jpg"
+  },
+  {
+    "name": "Adapter",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668192/h8n9lx0fzn78mrzjb1u6.jpg"
+  },
+  {
     "name": "Cable",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665161/iu5d8yyjjxl3qo15r3ks.jpg"
   },
@@ -46,6 +54,76 @@ const categories = [
 ];
 
 const products = [
+  {
+    "category": "STABILIZER",
+    "name": "VD SS02",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668043/ok7vg3gjwsxycdiouwyl.jpg"
+  },
+  {
+    "category": "STABILIZER",
+    "name": "VD SS04",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668042/x5iczw9gu2hhk2h575yx.png"
+  },
+  {
+    "category": "STABILIZER",
+    "name": "VD SS06",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668041/otyb7j5mljaqhul0tem5.png"
+  },
+  {
+    "category": "STABILIZER",
+    "name": "VD SS08",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668041/ecrtisfjfgalrzash3l7.png"
+  },
+  {
+    "category": "STABILIZER",
+    "name": "VD SS05",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668040/xneacvjxekgcuoupufwh.png"
+  },
+  {
+    "category": "STABILIZER",
+    "name": "VD SS03",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668039/uaon6sibuc4witdmfszn.jpg"
+  },
+  {
+    "category": "STABILIZER",
+    "name": "VD SS01",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668039/slq0fgccd850mzk0n5c2.jpg"
+  },
+  {
+    "category": "STABILIZER",
+    "name": "VD SS09",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668037/gdfnpopoemxvhpuh4ljm.png"
+  },
+  {
+    "category": "STABILIZER",
+    "name": "VD SS07",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668036/ouy4pjsl1cptwaeyozsp.png"
+  },
+  {
+    "category": "STABILIZER",
+    "name": "VD SS10",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668035/e0j6wbyb7v61by7nzw6x.png"
+  },
   {
     "category": "MIC",
     "name": "VD MIC030",
