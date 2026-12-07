@@ -1,5 +1,17 @@
 const categories = [
   {
+    "name": "Cable",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665161/iu5d8yyjjxl3qo15r3ks.jpg"
+  },
+  {
+    "name": "STABILIZER",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665156/coercte71rrsbzil38a2.jpg"
+  },
+  {
+    "name": "MIC",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665129/udi6cynyqaupadvrxdxf.jpg"
+  },
+  {
     "name": "Earphone",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796066016/davmvahgyedtjlvgqhar.jpg"
   },
@@ -34,6 +46,97 @@ const categories = [
 ];
 
 const products = [
+  {
+    "category": "MIC",
+    "name": "VD MIC015",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665314/rtv5triaa5lm0voipuep.png"
+  },
+  {
+    "category": "STABILIZER",
+    "name": "VD SS11",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665287/b9hskostol0dxaz6lz8m.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCS01",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665249/yqrxtmwx326bzkmlb2gu.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCA10",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665248/o1b9rmcrp4sqbikqwl7g.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCJ04",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665247/guv7lxuzt0zhzavhfhbn.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCA08",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665247/ge1g35ufyiy5pdaqoula.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD042",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796664949/ojo5i1bjoh3b4altexvf.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD031",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796664948/o80kuls1rkdpdcfmnyeu.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD004",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796664948/v2iql5hktyorzdyxckpq.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD009",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796664947/v9mitvlf0vjcmlhmwsms.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD019",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796664946/kbkntekkb1ixzm3wri4q.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC020",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796664864/xawjvffwgnuxszp3iv8v.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC029",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796664863/pqqfpmipu4k3hgii6lml.jpg"
+  },
   {
     "category": "Storage",
     "name": "USB 3.2 (A) 8GB",
