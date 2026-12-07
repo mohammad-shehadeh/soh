@@ -63,6 +63,580 @@ const categories = [
 
 const products = [
   {
+    "category": "power bank",
+    "name": "VD PB081",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671032/uatccb4qc8u05gkovems.jpg"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB024",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671032/ud0ilpgndscelcegbuii.jpg"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB031",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671031/wxol4uktf2pcnbafzs0k.jpg"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB049",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671030/u2vx6xobbprfvbzxvmht.png"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB057",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671030/c8utfxe66y3vz2fvyqan.png"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB066",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671029/a5pczfs9qgaguiui0all.jpg"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB080",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671028/dc9j4smltdoeodfc2xn0.jpg"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB070",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671027/ggjcdqd8pse07w2xqsmn.jpg"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB028",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671026/ips8fiboe4qfvu5r64th.jpg"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB082",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671026/ax20nxqqhi35amdkppmh.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD062",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670981/ab9lgyujepsyeg7hdt8r.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD060",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670980/mn1vqrlt5bworapy4ekc.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD056",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670979/hltvuoe8tqbelrctqyk2.png"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD053",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670979/nbzy9nf1m6vzj7xmqkov.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD050",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670978/itjpyjor0mteotw7fz6x.png"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD045",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670977/mngxkcqsonhhkvsyejue.png"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD049",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670976/opb91hvdyei1iuh7rcun.png"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD048",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670976/qplp9o1evaknczuti15l.png"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD040",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670975/lear5imfbmzf9sxcn29s.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD039",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670974/sbg4ks4vtjtxqguiwg47.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD038",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670974/sfi5cyapurua9shoeqpi.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD037",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670973/jzbtlelxyfxkekfjvhmh.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD036",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670972/wytd1eslqo1qcnsdkgxv.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD031",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670972/ijmrxmx5hi9injqcquqm.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD027",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670971/ve6fviyohjntieyossgz.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD073",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670971/rvsxj1tf4vvqinqd5ogz.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD019",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670970/s7tm8vawbkun0mzab3gc.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD030",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670969/wcfaefitmna6zdak4c45.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD072",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670969/pujgxzonh50hagffmek4.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD004",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670968/ecmhk9etdewhkifv2x9a.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD067",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670968/stwboohoytma8ozu9jfs.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD068",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670967/v1vhbjbw0ciacjz0i8on.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD018",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670966/oplwktl95zav75dqj0ll.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD005",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670966/twx9xl8q4emmhxafo86n.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD066",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670965/jgezvuxzgq80f98ucsra.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "VD BT069",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670922/utlanx1okcatdgkqq5yn.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "VD BT054",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670921/ly1lbmumdkpne0sktlfq.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "VD BT065",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670920/b6jzh4xjrkflkwk3qgjm.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR018",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670888/wbamwsghwhs4q4hyj5xu.png"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR015",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670888/e52gbyd3p4rhqalocp42.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR014",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670887/v89cylgiwbboyzno8gb3.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR016",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670886/kourzejbrtsutw7qmiks.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR012",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670886/ajfxjrzczqecorbpcked.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR013",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670885/mnmhtpyqt0ljepdamh0n.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR009",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670884/bvu6b375itwgwi9yfdcy.jpg"
+  },
+  {
+    "category": "Wireless charger",
+    "name": "VD WLC013",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670884/devbmfiqi8v5kki8molb.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR011",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670883/txgnkntvxah7590obadu.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR010",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670883/aiaxdxhsjwrvhus1rhss.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR008",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670882/wn5rnemkdo6p3jcquooa.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR035",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670880/mbhgigxfoe5dpnq24wjx.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR036",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670880/unwxbnfwixb6qirpwh1e.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR026",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670879/qvugqyj4pkjffny4xgz1.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR034",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670879/ogddkfhyughupd1jjmc9.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR005",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670878/zdafk7hezssqqem8wsu3.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR007",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670877/zcstz3qf6vilsonrfut4.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR030",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670877/kgameiyj7lrldohmstcv.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR001",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670876/vn8khfmvgzgjzqkbct4m.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR028",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670875/e0qtqsfm0wfjdygaduvw.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR022",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670875/g3zb2jg23xdru5yjrn0w.png"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR021",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670874/jbjpqnhjrqhy4wknlxge.png"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR024",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670873/kjc7mtnw2dlzksoejplg.png"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR023",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670872/kv5ahntximq6ifelkclw.png"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR020",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670872/yi0dymsrjmpcnrrycmaw.png"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR019",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670871/pnlowucpfgxcgvlzrhzz.png"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC010",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670842/yb7m1u00egvidujkqz5u.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC009",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670841/dyebxscraxtud2wfdlj5.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC008",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670840/r4mnkvqljilzxbukfah2.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC001",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670838/tysgzsyu0pc9dpayjkaz.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC007",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670838/vduzr4astluvwtdkjpev.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC005",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670837/u4lhtdrebpx25hv8d0p8.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC002",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670836/kiv2kztx37mtjzgjxmhp.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC028",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670836/ewpuxkghot2tnquaeijp.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC027",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670835/r0xeu9knaggjibhd6gq3.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC026",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670834/zncyqis1n0kdr4jczl3x.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC021",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670833/wxkl7vkvxbxox5ptpuev.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC024",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670833/ur56v2foxlmmxxv68piu.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC016",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670832/d5qztxtkavvjraf60hhr.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC015",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670831/qyhapkhx5pgywjs6ttfm.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC023",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670831/kdznr1z9gpopnkgouos2.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC017",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670830/uma3kdqvvsztyz4nyhdh.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC014",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670829/ncop8pm9nd8y7xzgcjqe.jpg"
+  },
+  {
+    "category": "Car charger",
+    "name": "VD CC011",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670829/i6ez0o7jpgddhip5kdep.jpg"
+  },
+  {
     "category": "Wireless charger",
     "name": "VD WLC005",
     "price": null,
