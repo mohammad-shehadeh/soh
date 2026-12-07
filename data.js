@@ -48,6 +48,139 @@ const categories = [
 const products = [
   {
     "category": "MIC",
+    "name": "VD MIC030",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667358/zb0mdpdiclld1jljlmif.jpg"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC015 2",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667357/qpyvujqdfcfmv7iwmvgg.png"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC002",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667355/wlkdgphsqahn0vtxpgnc.png"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC009",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667354/pxmr3shz4b4t3byeokoc.jpg"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC024(3)",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667353/ckivusz0e7u89xc3ahmm.jpg"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC04",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667352/f8goy4ckyxtkqzgdjnpg.png"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC019",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667351/vwttjpbqpozukohbftlu.png"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC008",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667350/pwiwxhersyzmaogvmaxr.jpg"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC005",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667349/tkaqv6twcxsuw2yzzrps.png"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC001",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667346/ypaypktvgagamjfh5p7o.jpg"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC006",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667344/yvmwz5walzkwsor1aybk.png"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC026",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667343/tj1dth6uzwwlgsazznp0.jpg"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC007",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667342/cgewmv5tdaktv0o8dfhv.jpg"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC016",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667341/pfv7eqhfh1lja1xja7h9.png"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC017",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667340/n0raazziicdengmjqgtu.png"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC018",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667340/hbxcydujaxdub85g0vci.png"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC022(3)",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667339/tftvtad5j109zuj95cup.jpg"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC003",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667336/awtok91woup7wwh4uw8s.png"
+  },
+  {
+    "category": "MIC",
+    "name": "VD MIC020(3)",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667334/n39kgghzzflk48ce1pd9.jpg"
+  },
+  {
+    "category": "MIC",
     "name": "VD MIC015",
     "price": null,
     "discountedPrice": null,
