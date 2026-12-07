@@ -64,6 +64,503 @@ const categories = [
 const products = [
   {
     "category": "power bank",
+    "name": "VD PB041",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672974/tzxtmwd2og9srwrc0dsn.png"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR031",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672974/ayllt74indo1swryoy42.jpg"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB060",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672973/gkadomh1evkmmgfs26kf.jpg"
+  },
+  {
+    "category": "Air pods",
+    "name": "VD BT063",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672972/jhc3dqn4tzvw5pqrie8r.jpg"
+  },
+  {
+    "category": "Holder",
+    "name": "VD HD076",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672971/si9iaiylaioexodgzx4p.jpg"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB061",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672971/elkues655bwat0bglhof.jpg"
+  },
+  {
+    "category": "Earphone",
+    "name": "VD EAR032",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672970/s0jzfksigh2n3xt5oqbs.jpg"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB063",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672969/cw8he2gh5gezcx9esvyw.jpg"
+  },
+  {
+    "category": "power bank",
+    "name": "VD PB062",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672969/efzzxc6bb8gv4xj0fgnr.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM04 3M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672926/r8aifsv0o58nda4twwkx.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM05 3M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672926/bvrbjrixco4ymotetiml.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCX05",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672925/mcrmd5dqdwdlxypb8uql.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM03 3M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672925/whkola8uuvvcqonegzdm.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC22CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672924/mjrljyosnquuflagvhpm.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM02 3M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672923/m7rnqqazq7aqosfp0k3q.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCX02",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672922/egcj9gn5iorernnfqswi.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCW03",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672921/k8g7y6jaajftvqzgsg2n.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC20CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672920/eixad3ajabgify223zcu.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM01 1M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672920/qf3xwcz4upibewyl1ea2.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCQ05",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672919/k0xbiegyedqtqr1nbbz1.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCQ02",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672918/sg0b8cykfkbabtibsmqt.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCA06",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672917/ce0mzrpogp44egci2oz2.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC19C",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672916/z9koe71zclrr0slmyozn.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC19CL",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672915/xxiszker5ewsqchfq0uf.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM04 2M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672914/lt32xy30k9y6nzy1h4g7.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM05 2M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672914/fds9ydozzspr156liquv.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM03 2M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672913/nl0e5fnffyjht6ub9dvk.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCX04",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672912/rhz2pfqaygrl69ysw33f.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCW05",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672912/xyr278kgbrirzcwencjq.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC20C",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672911/ksn4vhmzj9f0ejhng8mv.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM02 2M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672910/bkdmumeazdoahb0cchoa.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC20L",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672909/weukzxotdhbynhfq1lgi.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCB02",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672908/ew68d3qhgsbbatftync7.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCW02",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672907/e1vjrmvv9wsi3x5a9sda.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCQ04",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672906/vwccnnbgov8jctqytnsn.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC19CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672906/jit8gafsk5zhrphmkzp2.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM05 1M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672905/oojd8rar6nam4fojxtyg.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCA05",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672904/mtkspk7khh3v7vgk0hrd.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCX03",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672903/fw7k0oekrr5gx3jkulbn.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCQ01",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672903/szhgxkyuyymaqdjaqihp.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM04 1M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672902/vqshzb7ilb4akppdnfng.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCW04",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672901/sswtxophc2i8v2dvqwlk.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC20CL",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672900/xtru0nojsmq1kevrnzsc.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM03 1M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672900/bsvzahfaoqqec0yrp0do.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCM02 1M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672899/swnc7gppfnaepmrid1mw.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCQ03",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672898/tjao8y1iq1uodqirciqp.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC20M",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672898/g9avc3qx4ttztauvrehy.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCS03",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672897/slzybtxogpii0hcr6w28.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCB01",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672896/cllebjgnzlik5eq53rf9.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC19L",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672895/g1a0vhq1x7m1s8ipcx5r.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCA04",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672894/bj2puluzwzxxjfumzkmz.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC28CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672833/ebui1y50zeag7iyuxuv9.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC26CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672833/tl2fzm32jkchs6sydqo4.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC25CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672832/exrybtzwlnq9e2kcdxuo.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC27CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672831/aunhgcxpxovpwqnccxro.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC24CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672830/gattfsjzd1a1fv7az58u.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC24CL",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672830/a8jz35pcth5tl1qypmyx.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC12CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672829/doqu6kih0acttnzbrtku.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC12CL",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672828/ookancgs3pxeqikyfh6f.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC11CL",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672828/eken0pieer9olidsikqd.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC11CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672827/zlxca0hrfiks8oqkiny7.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC01C",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672826/k2reo49fxahabmedpds4.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC01CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672825/rnmgpbdbff0qeevozzmm.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCZ05",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672824/kivmwjnctun0b8mffjjg.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCZ04",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672823/zo1kcwosifakgjvc41oi.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCZ03",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672822/ctisnlnk65rzix6pqxeu.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCY02",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672821/bdzw7w0fywjeokqopveb.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCY05",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672821/esj7mogsk9gpekhzynjq.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCY03",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672820/oz3eeq9enug8ma3hvw4r.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCY04",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672819/zqjeugtfdowdxnv57xaz.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DCZ02",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672818/xztk6vxvfmqfdwmbohik.jpg"
+  },
+  {
+    "category": "power bank",
     "name": "VD PB081",
     "price": null,
     "discountedPrice": null,
