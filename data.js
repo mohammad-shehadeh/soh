@@ -63,6 +63,90 @@ const categories = [
 
 const products = [
   {
+    "category": "Cable",
+    "name": "VD DC27CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673559/rxnvrir7lkbfltghwfpm.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC25CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673558/wn7bmh7ekk1c2wblog3y.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC24CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673557/glqjuk9jxcvggmhldlkt.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC01C",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673557/udjbawhmclgdrakias6m.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC12CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673555/jvua3tpwzordlalnio8v.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC11CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673555/viztu4tjb6utdsqoskuk.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC26CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673554/hh8xnld8miikyknrqol1.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC11CL",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673553/ydda9urnjzsv09o1rjud.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC28CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673551/cijqj6dunbnubt1wvfxb.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC24CL",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673549/mfl1egodwkknyzo5z8dn.jpg"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC12CL",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673546/ylgjix04jsewzbbh5yty.png"
+  },
+  {
+    "category": "Cable",
+    "name": "VD DC01CC",
+    "price": null,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796673543/x7l1kyraj83lhvt0nvtr.png"
+  },
+  {
     "category": "power bank",
     "name": "VD PB041",
     "price": null,
