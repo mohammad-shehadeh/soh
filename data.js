@@ -1,5 +1,25 @@
 const categories = [
   {
+    "name": "Headphones",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668198/mnktiql1hchw2donla1z.jpg"
+  },
+  {
+    "name": "Cable",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665161/iu5d8yyjjxl3qo15r3ks.jpg"
+  },
+  {
+    "name": "Earphone",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796066016/davmvahgyedtjlvgqhar.jpg"
+  },
+  {
+    "name": "power bank",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796061245/ofjpfn4lljd86jljck9i.jpg"
+  },
+  {
+    "name": "speaker",
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060737/wfe5e74pgemdxtl90b28.jpg"
+  },
+  {
     "name": "diverse",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668456/wwjpsfsuubjyfrpdbebo.jpg"
   },
@@ -8,16 +28,8 @@ const categories = [
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668450/i4yzgiyyn90m9lefe0au.jpg"
   },
   {
-    "name": "Headphones",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668198/mnktiql1hchw2donla1z.jpg"
-  },
-  {
     "name": "Adapter",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668192/h8n9lx0fzn78mrzjb1u6.jpg"
-  },
-  {
-    "name": "Cable",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665161/iu5d8yyjjxl3qo15r3ks.jpg"
   },
   {
     "name": "STABILIZER",
@@ -28,20 +40,12 @@ const categories = [
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665129/udi6cynyqaupadvrxdxf.jpg"
   },
   {
-    "name": "Earphone",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796066016/davmvahgyedtjlvgqhar.jpg"
-  },
-  {
     "name": "Storage",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060970/anesftkn6g1zyi1thogi.jpg"
   },
   {
     "name": "Air pods",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060642/kkutlfrzocdjra7idddt.jpg"
-  },
-  {
-    "name": "power bank",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796061245/ofjpfn4lljd86jljck9i.jpg"
   },
   {
     "name": "Car charger",
@@ -54,10 +58,6 @@ const categories = [
   {
     "name": "Adapter",
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796061518/dn3weycpb3ug6hi3igtx.jpg"
-  },
-  {
-    "name": "speaker",
-    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796060737/wfe5e74pgemdxtl90b28.jpg"
   }
 ];
 
