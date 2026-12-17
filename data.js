@@ -65,7 +65,7 @@ const products = [
   {
     "category": "power bank",
     "name": "VD PB041",
-    "price": null,
+    "price": 23,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672974/tzxtmwd2og9srwrc0dsn.png"
   },
@@ -79,7 +79,7 @@ const products = [
   {
     "category": "power bank",
     "name": "VD PB060",
-    "price": null,
+    "price": 25,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672973/gkadomh1evkmmgfs26kf.jpg"
   },
@@ -100,7 +100,7 @@ const products = [
   {
     "category": "power bank",
     "name": "VD PB061",
-    "price": null,
+    "price": 35,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672971/elkues655bwat0bglhof.jpg"
   },
@@ -114,14 +114,14 @@ const products = [
   {
     "category": "power bank",
     "name": "VD PB063",
-    "price": null,
+    "price": 75,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672969/cw8he2gh5gezcx9esvyw.jpg"
   },
   {
     "category": "power bank",
     "name": "VD PB062",
-    "price": null,
+    "price": 50,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672969/efzzxc6bb8gv4xj0fgnr.jpg"
   },
@@ -1619,77 +1619,77 @@ const products = [
   {
     "category": "Storage",
     "name": "USB 3.2 (A) 8GB",
-    "price": 0,
+    "price": 16,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069916/oopta0u3iteoely6wyzo.jpg"
   },
   {
     "category": "Storage",
     "name": "USB 3.2 (A) 16GB",
-    "price": 0,
+    "price": 20,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069910/p6xthma5jtllxtqpmtq5.jpg"
   },
   {
     "category": "Storage",
     "name": "USB 3.2 (A) 32GB",
-    "price": 0,
+    "price": 25,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069904/r6bc5hdfmaifs4e44bup.jpg"
   },
   {
     "category": "Storage",
     "name": "USB 3.2 (A) 64GB",
-    "price": 0,
+    "price": 32,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069898/tn4dplhlnm9fmb7dfxzv.jpg"
   },
   {
     "category": "Storage",
     "name": "USB 3.2 (A) 128GB",
-    "price": 0,
+    "price": 65,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069892/qjvztzgyc1lmxcmxi3p1.jpg"
   },
   {
     "category": "Storage",
     "name": "USB 3.2 (A) 256GB",
-    "price": 0,
+    "price": 105,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069887/xtl4j2pwxsjufkfbsotv.jpg"
   },
   {
     "category": "Storage",
     "name": "USB 3.2 (A+C) 16GB",
-    "price": 0,
+    "price": 20,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069833/omffwyyis9wt7uupp1z1.jpg"
   },
   {
     "category": "Storage",
     "name": "USB 3.2 (A+C) 32GB",
-    "price": 0,
+    "price": 25,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069804/fokom1algujhwfsbwlka.jpg"
   },
   {
     "category": "Storage",
     "name": "USB 3.2 (A+C) 64GB",
-    "price": 0,
+    "price": 36,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069799/tvdv6avfgeot4jhpaolw.jpg"
   },
   {
     "category": "Storage",
     "name": "USB 3.2 (A+C) 128GB",
-    "price": 0,
+    "price": 65,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069794/dvzorkg1ms8gfv6cuk3l.jpg"
   },
   {
     "category": "Storage",
     "name": "USB 3.2 (A+C) 256GB",
-    "price": 0,
+    "price": 110,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796069788/rxtkz2jjvz6zdcmafgkk.jpg"
   },
@@ -1731,112 +1731,112 @@ const products = [
   {
     "category": "Storage",
     "name": "Memory 256GB",
-    "price": 0,
+    "price": 130,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068488/qcahf6iznalefkvmmfcw.jpg"
   },
   {
     "category": "Storage",
     "name": "Memory 128GB",
-    "price": 0,
+    "price": 75,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068481/ql1sqalxygiqro1aiu7d.jpg"
   },
   {
     "category": "Storage",
     "name": "Memory 64GB",
-    "price": 0,
+    "price": 36,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068476/f2ejweygyoyzrnuuascq.jpg"
   },
   {
     "category": "Storage",
     "name": "Memory 32GB",
-    "price": 0,
+    "price": 23,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068471/dleofzfqbfrthqwpefry.jpg"
   },
   {
     "category": "Storage",
     "name": "Memory 16GB",
-    "price": 0,
+    "price": 16,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068465/fmzva3yjja2mhtzridxx.jpg"
   },
   {
     "category": "speaker",
     "name": "SPK027L",
-    "price": 0,
+    "price": 550,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068006/pz2suswvnqfdssjg981i.jpg"
   },
   {
     "category": "speaker",
     "name": "SPK027S",
-    "price": 0,
+    "price": 190,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796068000/br7ac7cpecx1nwlhoqz3.jpg"
   },
   {
     "category": "speaker",
     "name": "SPK027M",
-    "price": 0,
+    "price": 280,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067979/km89yq9aoqgfiqyamijn.jpg"
   },
   {
     "category": "speaker",
     "name": "SPK026L",
-    "price": 0,
+    "price": 370,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067969/n3rawh7fji40vm9zkezu.jpg"
   },
   {
     "category": "speaker",
     "name": "SPK026S",
-    "price": 0,
+    "price": 180,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067959/vkdeftggtxligdhtegsh.jpg"
   },
   {
     "category": "speaker",
     "name": "SPK026M",
-    "price": 0,
+    "price": 270,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067951/megdljgysygyixvusm8h.jpg"
   },
   {
     "category": "speaker",
     "name": "SPK025",
-    "price": 0,
+    "price": 145,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067938/vcnokh7lhxekxh72k0wm.jpg"
   },
   {
     "category": "speaker",
     "name": "SPK023",
-    "price": 0,
+    "price": 60,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067931/hvde3vxvrwir7ewpx6w0.jpg"
   },
   {
     "category": "speaker",
     "name": "SPK022",
-    "price": 0,
+    "price": 43,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067900/csbv4h85ftumk8thopkw.jpg"
   },
   {
     "category": "speaker",
     "name": "SPK021",
-    "price": 0,
+    "price": 130,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067845/svi3x9hqnybj15nnk8xd.jpg"
   },
   {
     "category": "speaker",
     "name": "SPK020",
-    "price": 0,
+    "price": 30,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796067840/ukun9ppkxj9mjgwkpczh.jpg"
   },
