@@ -63,6 +63,13 @@ const categories = [
 
 const products = [
   {
+    "category": "Adapter",
+    "name": "VD ADP051-10M",
+    "price": 20,
+    "discountedPrice": null,
+    "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1797761555/mtuxprhlisfmezqppyn1.png"
+  },
+  {
     "category": "power bank",
     "name": "VD PB041",
     "price": 23,
