@@ -93,7 +93,7 @@ const products = [
   {
     "category": "Air pods",
     "name": "VD BT063",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672972/jhc3dqn4tzvw5pqrie8r.jpg"
   },
@@ -646,14 +646,14 @@ const products = [
   {
     "category": "Holder",
     "name": "VD HD060",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670980/mn1vqrlt5bworapy4ekc.jpg"
   },
   {
     "category": "Holder",
     "name": "VD HD056",
-    "price": null,
+    "price": 12,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670979/hltvuoe8tqbelrctqyk2.png"
   },
@@ -688,7 +688,7 @@ const products = [
   {
     "category": "Holder",
     "name": "VD HD048",
-    "price": null,
+    "price": 13,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670976/qplp9o1evaknczuti15l.png"
   },
@@ -723,7 +723,7 @@ const products = [
   {
     "category": "Holder",
     "name": "VD HD036",
-    "price": null,
+    "price": 18,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670972/wytd1eslqo1qcnsdkgxv.jpg"
   },
@@ -737,14 +737,14 @@ const products = [
   {
     "category": "Holder",
     "name": "VD HD027",
-    "price": null,
+    "price": 6,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670971/ve6fviyohjntieyossgz.jpg"
   },
   {
     "category": "Holder",
     "name": "VD HD073",
-    "price": null,
+    "price": 13,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670971/rvsxj1tf4vvqinqd5ogz.jpg"
   },
@@ -765,7 +765,7 @@ const products = [
   {
     "category": "Holder",
     "name": "VD HD072",
-    "price": null,
+    "price": 20,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670969/pujgxzonh50hagffmek4.jpg"
   },
@@ -793,14 +793,14 @@ const products = [
   {
     "category": "Holder",
     "name": "VD HD018",
-    "price": null,
+    "price": 9,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670966/oplwktl95zav75dqj0ll.jpg"
   },
   {
     "category": "Holder",
     "name": "VD HD005",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670966/twx9xl8q4emmhxafo86n.jpg"
   },
@@ -828,7 +828,7 @@ const products = [
   {
     "category": "Air pods",
     "name": "VD BT065",
-    "price": null,
+    "price": 25,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670920/b6jzh4xjrkflkwk3qgjm.jpg"
   },
@@ -1016,7 +1016,7 @@ const products = [
   },
   {
     "category": "Car charger",
-    "name": "VD CC010",
+    "name": "VD 2010",
     "price": null,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670842/yb7m1u00egvidujkqz5u.jpg"
@@ -1024,14 +1024,14 @@ const products = [
   {
     "category": "Car charger",
     "name": "VD CC009",
-    "price": null,
+    "price": 9,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670841/dyebxscraxtud2wfdlj5.jpg"
   },
   {
     "category": "Car charger",
     "name": "VD CC008",
-    "price": null,
+    "price": 12,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670840/r4mnkvqljilzxbukfah2.jpg"
   },
@@ -1066,7 +1066,7 @@ const products = [
   {
     "category": "Car charger",
     "name": "VD CC028",
-    "price": null,
+    "price": 17,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670836/ewpuxkghot2tnquaeijp.jpg"
   },
@@ -1129,7 +1129,7 @@ const products = [
   {
     "category": "Car charger",
     "name": "VD CC014",
-    "price": null,
+    "price": 10,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670829/ncop8pm9nd8y7xzgcjqe.jpg"
   },
@@ -1346,14 +1346,14 @@ const products = [
   {
     "category": "STABILIZER",
     "name": "VD SS06",
-    "price": null,
+    "price": 12,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668041/otyb7j5mljaqhul0tem5.png"
   },
   {
     "category": "STABILIZER",
     "name": "VD SS08",
-    "price": null,
+    "price": 30,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668041/ecrtisfjfgalrzash3l7.png"
   },
@@ -1367,21 +1367,21 @@ const products = [
   {
     "category": "STABILIZER",
     "name": "VD SS03",
-    "price": null,
+    "price": 18,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668039/uaon6sibuc4witdmfszn.jpg"
   },
   {
     "category": "STABILIZER",
     "name": "VD SS01",
-    "price": null,
+    "price": 25,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668039/slq0fgccd850mzk0n5c2.jpg"
   },
   {
     "category": "STABILIZER",
     "name": "VD SS09",
-    "price": null,
+    "price": 35,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668037/gdfnpopoemxvhpuh4ljm.png"
   },
@@ -1598,7 +1598,7 @@ const products = [
   {
     "category": "Holder",
     "name": "VD HD009",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796664947/v9mitvlf0vjcmlhmwsms.jpg"
   },
@@ -1612,7 +1612,7 @@ const products = [
   {
     "category": "Car charger",
     "name": "VD CC020",
-    "price": null,
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796664864/xawjvffwgnuxszp3iv8v.jpg"
   },
