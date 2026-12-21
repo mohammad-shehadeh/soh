@@ -226,7 +226,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DC19C",
-    "price": null,
+    "price": 2.2,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672916/z9koe71zclrr0slmyozn.jpg"
   },
@@ -408,7 +408,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCB01",
-    "price": null,
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672896/cllebjgnzlik5eq53rf9.jpg"
   },
@@ -471,7 +471,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DC12CC",
-    "price": null,
+    "price": 7,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672829/doqu6kih0acttnzbrtku.png"
   },
@@ -569,28 +569,28 @@ const products = [
   {
     "category": "power bank",
     "name": "VD PB081",
-    "price": null,
+    "price": 30,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671032/uatccb4qc8u05gkovems.jpg"
   },
   {
     "category": "power bank",
     "name": "VD PB024",
-    "price": null,
+    "price": 30,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671032/ud0ilpgndscelcegbuii.jpg"
   },
   {
     "category": "power bank",
     "name": "VD PB031",
-    "price": null,
+    "price": 50,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671031/wxol4uktf2pcnbafzs0k.jpg"
   },
   {
     "category": "power bank",
     "name": "VD PB049",
-    "price": null,
+    "price": 35,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671030/u2vx6xobbprfvbzxvmht.png"
   },
@@ -604,14 +604,14 @@ const products = [
   {
     "category": "power bank",
     "name": "VD PB066",
-    "price": null,
+    "price": 90,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671029/a5pczfs9qgaguiui0all.jpg"
   },
   {
     "category": "power bank",
     "name": "VD PB080",
-    "price": null,
+    "price": 80,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671028/dc9j4smltdoeodfc2xn0.jpg"
   },
@@ -632,7 +632,7 @@ const products = [
   {
     "category": "power bank",
     "name": "VD PB082",
-    "price": null,
+    "price": 40,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796671026/ax20nxqqhi35amdkppmh.jpg"
   },
@@ -702,14 +702,14 @@ const products = [
   {
     "category": "Holder",
     "name": "VD HD039",
-    "price": null,
+    "price": 17,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670974/sbg4ks4vtjtxqguiwg47.jpg"
   },
   {
     "category": "Holder",
     "name": "VD HD038",
-    "price": null,
+    "price": 18,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670974/sfi5cyapurua9shoeqpi.jpg"
   },
@@ -730,7 +730,7 @@ const products = [
   {
     "category": "Holder",
     "name": "VD HD031",
-    "price": null,
+    "price": 20,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670972/ijmrxmx5hi9injqcquqm.jpg"
   },
@@ -1094,7 +1094,7 @@ const products = [
   {
     "category": "Car charger",
     "name": "VD CC024",
-    "price": null,
+    "price": 100,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670833/ur56v2foxlmmxxv68piu.jpg"
   },
@@ -1444,7 +1444,7 @@ const products = [
   {
     "category": "MIC",
     "name": "VD MIC019",
-    "price": null,
+    "price": 65,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667351/vwttjpbqpozukohbftlu.png"
   },
@@ -1493,7 +1493,7 @@ const products = [
   {
     "category": "MIC",
     "name": "VD MIC016",
-    "price": null,
+    "price": 45,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667341/pfv7eqhfh1lja1xja7h9.png"
   },
@@ -1528,7 +1528,7 @@ const products = [
   {
     "category": "MIC",
     "name": "VD MIC020(3)",
-    "price": null,
+    "price": 30,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667334/n39kgghzzflk48ce1pd9.jpg"
   },
