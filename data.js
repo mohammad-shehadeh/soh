@@ -1171,7 +1171,7 @@ const products = [
   {
     "category": "diverse",
     "name": "VD TAG001有条码",
-    "price": 25,
+    "price": 20,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668550/zcctrl1cqddmvohvxzcz.jpg"
   },
