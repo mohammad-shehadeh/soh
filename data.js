@@ -142,7 +142,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCM05 3M",
-    "price": null,
+    "price": 9,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672926/bvrbjrixco4ymotetiml.jpg"
   },
@@ -331,7 +331,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCA05",
-    "price": null,
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672904/mtkspk7khh3v7vgk0hrd.jpg"
   },
@@ -366,7 +366,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DC20CL",
-    "price": null,
+    "price": 3.5,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672900/xtru0nojsmq1kevrnzsc.jpg"
   },
@@ -478,7 +478,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DC12CL",
-    "price": null,
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672828/ookancgs3pxeqikyfh6f.png"
   },
@@ -499,7 +499,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DC01C",
-    "price": null,
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672826/k2reo49fxahabmedpds4.png"
   },
@@ -1549,7 +1549,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCS01",
-    "price": null,
+    "price": 13,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665249/yqrxtmwx326bzkmlb2gu.png"
   },
