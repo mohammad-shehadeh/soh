@@ -184,7 +184,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCW03",
-    "price": null,
+    "price": 4,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672921/k8g7y6jaajftvqzgsg2n.png"
   },
@@ -254,7 +254,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCM03 2M",
-    "price": null,
+    "price": 6,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672913/nl0e5fnffyjht6ub9dvk.jpg"
   },
@@ -296,7 +296,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCB02",
-    "price": null,
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672908/ew68d3qhgsbbatftync7.jpg"
   },
@@ -415,7 +415,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DC19L",
-    "price": null,
+    "price": 4,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672895/g1a0vhq1x7m1s8ipcx5r.jpg"
   },
@@ -450,21 +450,21 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DC27CC",
-    "price": null,
+    "price": 7,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672831/aunhgcxpxovpwqnccxro.jpg"
   },
   {
     "category": "Cable",
     "name": "VD DC24CC",
-    "price": null,
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672830/gattfsjzd1a1fv7az58u.jpg"
   },
   {
     "category": "Cable",
     "name": "VD DC24CL",
-    "price": null,
+    "price": 9,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672830/a8jz35pcth5tl1qypmyx.jpg"
   },
@@ -506,7 +506,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DC01CC",
-    "price": null,
+    "price": 10,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672825/rnmgpbdbff0qeevozzmm.png"
   },
@@ -520,7 +520,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCZ04",
-    "price": null,
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672823/zo1kcwosifakgjvc41oi.jpg"
   },
@@ -534,7 +534,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCY02",
-    "price": null,
+    "price": 6,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672821/bdzw7w0fywjeokqopveb.jpg"
   },
@@ -835,14 +835,14 @@ const products = [
   {
     "category": "Earphone",
     "name": "VD EAR018",
-    "price": null,
+    "price": 6,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670888/wbamwsghwhs4q4hyj5xu.png"
   },
   {
     "category": "Earphone",
     "name": "VD EAR015",
-    "price": null,
+    "price": 4,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670888/e52gbyd3p4rhqalocp42.jpg"
   },
@@ -856,14 +856,14 @@ const products = [
   {
     "category": "Earphone",
     "name": "VD EAR016",
-    "price": null,
+    "price": 6,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670886/kourzejbrtsutw7qmiks.jpg"
   },
   {
     "category": "Earphone",
     "name": "VD EAR012",
-    "price": null,
+    "price": 7,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670886/ajfxjrzczqecorbpcked.jpg"
   },
@@ -877,21 +877,21 @@ const products = [
   {
     "category": "Earphone",
     "name": "VD EAR009",
-    "price": null,
+    "price": 4,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670884/bvu6b375itwgwi9yfdcy.jpg"
   },
   {
     "category": "Wireless charger",
     "name": "VD WLC013",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670884/devbmfiqi8v5kki8molb.jpg"
   },
   {
     "category": "Earphone",
     "name": "VD EAR011",
-    "price": null,
+    "price": 4,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670883/txgnkntvxah7590obadu.jpg"
   },
@@ -996,7 +996,7 @@ const products = [
   {
     "category": "Earphone",
     "name": "VD EAR023",
-    "price": null,
+    "price": 7,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670872/kv5ahntximq6ifelkclw.png"
   },
@@ -1570,7 +1570,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCA08",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796665247/ge1g35ufyiy5pdaqoula.jpg"
   },
