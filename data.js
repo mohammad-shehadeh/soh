@@ -156,14 +156,14 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCM03 3M",
-    "price": null,
+    "price": 6,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672925/whkola8uuvvcqonegzdm.jpg"
   },
   {
     "category": "Cable",
     "name": "VD DC22CC",
-    "price": null,
+    "price": 7,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672924/mjrljyosnquuflagvhpm.jpg"
   },
@@ -205,14 +205,14 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCQ05",
-    "price": null,
+    "price": 5,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672919/k0xbiegyedqtqr1nbbz1.jpg"
   },
   {
     "category": "Cable",
     "name": "VD DCQ02",
-    "price": null,
+    "price": 4,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672918/sg0b8cykfkbabtibsmqt.jpg"
   },
@@ -310,7 +310,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCQ04",
-    "price": null,
+    "price": 6,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672906/vwccnnbgov8jctqytnsn.jpg"
   },
@@ -352,7 +352,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCM04 1M",
-    "price": null,
+    "price": 4,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672902/vqshzb7ilb4akppdnfng.jpg"
   },
@@ -373,7 +373,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCM03 1M",
-    "price": null,
+    "price": 3,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672900/bsvzahfaoqqec0yrp0do.jpg"
   },
@@ -387,7 +387,7 @@ const products = [
   {
     "category": "Cable",
     "name": "VD DCQ03",
-    "price": null,
+    "price": 3.5,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796672898/tjao8y1iq1uodqirciqp.jpg"
   },
@@ -716,7 +716,7 @@ const products = [
   {
     "category": "Holder",
     "name": "VD HD037",
-    "price": null,
+    "price": 12,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670973/jzbtlelxyfxkekfjvhmh.jpg"
   },
@@ -1108,7 +1108,7 @@ const products = [
   {
     "category": "Car charger",
     "name": "VD CC015",
-    "price": null,
+    "price": 8,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796670831/qyhapkhx5pgywjs6ttfm.jpg"
   },
@@ -1339,7 +1339,7 @@ const products = [
   {
     "category": "STABILIZER",
     "name": "VD SS04",
-    "price": null,
+    "price": 10,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668042/x5iczw9gu2hhk2h575yx.png"
   },
@@ -1395,7 +1395,7 @@ const products = [
   {
     "category": "STABILIZER",
     "name": "VD SS10",
-    "price": null,
+    "price": 50,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796668035/e0j6wbyb7v61by7nzw6x.png"
   },
@@ -1465,7 +1465,7 @@ const products = [
   {
     "category": "MIC",
     "name": "VD MIC001",
-    "price": null,
+    "price": 7,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667346/ypaypktvgagamjfh5p7o.jpg"
   },
@@ -1486,7 +1486,7 @@ const products = [
   {
     "category": "MIC",
     "name": "VD MIC007",
-    "price": null,
+    "price": 15,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796667342/cgewmv5tdaktv0o8dfhv.jpg"
   },
@@ -1619,7 +1619,7 @@ const products = [
   {
     "category": "Car charger",
     "name": "VD CC029",
-    "price": null,
+    "price": 35,
     "discountedPrice": null,
     "image": "https://res.cloudinary.com/dmyrt4caj/image/upload/v1796664863/pqqfpmipu4k3hgii6lml.jpg"
   },
